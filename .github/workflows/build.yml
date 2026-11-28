@@ -35,7 +35,7 @@ jobs:
         body: "This PR contains automated changes."
         labels: "auto-merge"
     # Auto-merge of the upstream code is a deliberate choice: this repository
-    # is a renamed copy of sbcgua/ajson and nothing else, abap2UI5 reviews the
+    # is a renamed copy of sbcgua/ajson and nothing else, its consumers review the
     # copy again when its own mirror workflow pulls it into src/00/01, and an
     # update that waits here for a human review simply never arrives.
     # create-pull-request v8 reports what it did as pull-request-operation
