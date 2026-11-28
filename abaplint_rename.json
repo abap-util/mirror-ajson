@@ -20,17 +20,17 @@
       {
         "type": "CLAS|INTF",
         "oldName": "ZCL_AJSON_REF_INITIALIZER_LIB",
-        "newName": "Z2UI5_CL_AJSON_REFINITLIB"
+        "newName": "ZABAPUTIL_CL_AJSON_REFINITLIB"
       },
       {
         "type": "CLAS|INTF",
         "oldName": "ZIF_AJSON_REF_INITIALIZER",
-        "newName": "Z2UI5_IF_AJSON_REFINIT"
+        "newName": "ZABAPUTIL_IF_AJSON_REFINIT"
       },
       {
         "type": "CLAS|INTF",
         "oldName": "z(.*)_ajson",
-        "newName": "z2ui5_$1_ajson"
+        "newName": "zabaputil_$1_ajson"
       }
     ]
   },
