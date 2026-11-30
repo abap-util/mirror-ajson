@@ -19,18 +19,63 @@
     "patterns": [
       {
         "type": "CLAS|INTF",
-        "oldName": "ZCL_AJSON_REF_INITIALIZER_LIB",
-        "newName": "ZABAPUTIL_CL_AJSON_REFINITLIB"
+        "oldName": "^ZCL_AJSON_REF_INITIALIZER_LIB$",
+        "newName": "ZABAPUTIL_CL_UTIL_AJSON_RILIB"
       },
       {
         "type": "CLAS|INTF",
-        "oldName": "ZIF_AJSON_REF_INITIALIZER",
-        "newName": "ZABAPUTIL_IF_AJSON_REFINIT"
+        "oldName": "^ZIF_AJSON_REF_INITIALIZER$",
+        "newName": "ZABAPUTIL_IF_UTIL_AJSON_RINIT"
       },
       {
         "type": "CLAS|INTF",
-        "oldName": "z(.*)_ajson",
-        "newName": "zabaputil_$1_ajson"
+        "oldName": "^ZCL_AJSON_FILTER_LIB$",
+        "newName": "ZABAPUTIL_CL_UTIL_AJSON_FLIB"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZCL_AJSON_MAPPING$",
+        "newName": "ZABAPUTIL_CL_UTIL_AJSON_MAP"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZCL_AJSON_UTILITIES$",
+        "newName": "ZABAPUTIL_CL_UTIL_AJSON_UTILS"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZCL_AJSON$",
+        "newName": "ZABAPUTIL_CL_UTIL_AJSON"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZCX_AJSON_ERROR$",
+        "newName": "ZABAPUTIL_CX_UTIL_AJSON_ERROR"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZIF_AJSON_FILTER$",
+        "newName": "ZABAPUTIL_IF_UTIL_AJSON_FILT"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZIF_AJSON_ITERATOR$",
+        "newName": "ZABAPUTIL_IF_UTIL_AJSON_ITER"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZIF_AJSON_MAPPING$",
+        "newName": "ZABAPUTIL_IF_UTIL_AJSON_MAP"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZIF_AJSON_TYPES$",
+        "newName": "ZABAPUTIL_IF_UTIL_AJSON_TYPES"
+      },
+      {
+        "type": "CLAS|INTF",
+        "oldName": "^ZIF_AJSON$",
+        "newName": "ZABAPUTIL_IF_UTIL_AJSON"
       }
     ]
   },

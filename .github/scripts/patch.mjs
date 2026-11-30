@@ -13,14 +13,14 @@ import { readFileSync, writeFileSync } from "node:fs";
 const patches = [
   {
     // abap2UI5 serializes app instances that hold a mapping reference
-    file: "src/zabaputil_if_ajson_mapping.intf.abap",
+    file: "src/zabaputil_if_util_ajson_map.intf.abap",
     find: `  PUBLIC.\n`,
     replace: `  PUBLIC.\n\n  INTERFACES if_serializable_object.\n`,
   },
   {
     // ATC "Low Performance Operations on Internal Tables": the subtree delete
     // has no key access to offer (path CP ...), same as the statement above it
-    file: "src/zabaputil_cl_ajson.clas.abap",
+    file: "src/zabaputil_cl_util_ajson.clas.abap",
     find: `      DELETE mt_json_tree WHERE path CP lv_parent_path.\n`,
     replace: `      DELETE mt_json_tree WHERE path CP lv_parent_path. "#EC CI_SORTSEQ\n`,
   },
@@ -31,7 +31,7 @@ const patches = [
     // class still compiles on 7.02, where the first branch is taken. This also
     // drops the only reference to IF_AUNIT_CONSTANTS, which ABAP Cloud reports
     // as deprecated and whose successor IF_ABAP_UNIT_CONSTANT 7.02 does not have.
-    file: "src/zabaputil_cl_ajson.clas.testclasses.abap",
+    file: "src/zabaputil_cl_util_ajson.clas.testclasses.abap",
     find:
       `      CATCH cx_sy_dyn_call_illegal_class.\n` +
       `        cl_abap_unit_assert=>fail( level = if_aunit_constants=>tolerable ).\n`,
@@ -65,7 +65,7 @@ const patches = [
     // T100 key fills four of them on purpose - the pragma is the one the
     // check itself names. It sits on the msgid line, where the finding is
     // reported: each part of the chained CONSTANTS is a statement of its own.
-    file: "src/zabaputil_cx_ajson_error.clas.abap",
+    file: "src/zabaputil_cx_util_ajson_error.clas.abap",
     find: `      msgid type symsgid value '00',\n`,
     replace: `      msgid type symsgid value '00' ##MG_MISSING,\n`,
   },
